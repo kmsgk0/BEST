@@ -1,0 +1,41 @@
+You are a Python programmer. Implement the solve method in the Solution class.
+The input parameters are already provided to solve. Return the required result from solve.
+Start from the current problem only; this prompt is self-contained.
+
+Here is an example:
+---
+# Problem Statement
+Given an array of integers `nums`, return the number of elements in the array that are greater than 1.
+
+The main function of the solution is defined as:
+```python
+class Solution:
+    def solve(self, nums):
+        # write your code here
+```
+where:
+- `nums` is the array of integers.
+- The method returns how many elements are greater than 1.
+
+# Example 1:
+- Input: `nums = [1, 2, 3, 2, 1]`
+- Output: `3`
+
+Constraints:
+- `1 <= len(nums), nums[i] <= 10000`
+- Time limit: 1000 ms
+- Memory limit: 640 KB
+---
+
+Return only the Python class definition. Your implementation must be encapsulated in `class Solution`.
+
+```python
+class Solution:
+    def solve(self, nums):
+        n = len(nums)
+        ans = 0
+        for i in range(n):
+            if nums[i] > 1:
+                ans += 1
+        return ans
+```

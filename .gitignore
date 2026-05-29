@@ -1,0 +1,16 @@
+.env
+__pycache__
+.vscode
+docs/
+data/problem*
+test*
+*.yaml
+*.log
+*.csv
+*.in
+*.out
+*.zip
+process/*
+!process/calculate.py
+export_result/
+CLAUDE.md
